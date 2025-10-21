@@ -1,6 +1,6 @@
 # shopping_cart
 
-A new Flutter project.
+A shopping cart application exploring meals and showcasing my learning phase.
 
 ## Getting Started
 
